@@ -23,7 +23,7 @@ Na E&#8209;inscrição, participei da refatoração da criação de eventos, o f
 
 <br>
 
-<a href="https://leonardollr.vercel.app/projetos/drop"><img src="assets/drop.webp" width="100%" alt="Drop: pista de dança feita de esferas, quatro temas de site e o painel no celular"></a>
+<a href="https://leonardollr.vercel.app/projetos/drop"><img src="assets/drop.webp" width="100%" alt="Drop: pista de dança feita de esferas, quatro sites, cada um com um tema, e o painel no celular"></a>
 
 Minha plataforma de sites para DJs. Cada cliente tem o próprio site e um painel que cabe no celular, todos na mesma aplicação. O código é privado.
 
@@ -31,7 +31,7 @@ Minha plataforma de sites para DJs. Cada cliente tem o próprio site e um painel
 
 <br>
 
-<a href="https://github.com/LeozinLL/sites-profissionais"><img src="assets/sites-profissionais.webp" width="100%" alt="Sites profissionais: página feita de esferas e o mesmo convite com defeitos marcados e corrigido"></a>
+<a href="https://github.com/LeozinLL/sites-profissionais"><img src="assets/sites-profissionais.webp" width="100%" alt="Sites profissionais: página feita de esferas e o mesmo site em duas versões, a genérica e a feita com critério"></a>
 
 Skill de código aberto que ensina agentes como Claude, Cursor e Codex a fazer site com critério, e um verificador que abre a página em três tamanhos de tela e acha o que quebrou.
 
