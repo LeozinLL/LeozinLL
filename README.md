@@ -1,9 +1,4 @@
-<a href="https://leonardollr.vercel.app"><picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/topo-escuro-parado.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/topo-claro-parado.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/topo-escuro.webp">
-  <img src="assets/topo-claro.webp" width="100%" alt="Leonardo Lima, desenvolvedor front-end. Um Saturno feito de 10 mil esferas se desmancha e vira o QR Code do LinkedIn dele.">
-</picture></a>
+<a href="https://leonardollr.vercel.app"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/topo-escuro-parado.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/topo-claro-parado.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/topo-escuro.webp"><img src="assets/topo-claro.webp" width="100%" alt="Leonardo Lima, desenvolvedor front-end. Um Saturno feito de 10 mil esferas se desmancha e vira o QR Code do LinkedIn dele."></picture></a>
 
 Faço interfaces web e mobile desde 2022. Gosto de ficar perto do produto e entender o problema antes de escrever a primeira linha. Trabalho com agentes de IA no dia a dia e sou bacharel em Sistemas de Informação pela UFF.
 
