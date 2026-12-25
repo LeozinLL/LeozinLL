@@ -14,7 +14,7 @@ Gosto de ficar perto do produto e entender o problema antes de escrever a interf
 
 ### [E-i Check-in](https://apps.apple.com/us/app/id1071614268)
 
-<a href="https://apps.apple.com/us/app/id1071614268"><img src="assets/ei-check-in.webp" width="100%" alt="Tela de eventos do aplicativo E-i Check-in"></a>
+<a href="https://apps.apple.com/us/app/id1071614268"><img src="assets/ei-check-in.webp" width="100%" alt="Ilustração de uma lista de credenciamento no celular, com nomes fictícios"></a>
 
 Aplicativo de credenciamento que desenvolvi na E&#8209;inscrição, publicado na App Store e no Google Play. Conduzi o projeto do planejamento à publicação. A entrada é feita pela leitura do QR Code ou pela busca do participante, em uma lista virtualizada para aguentar eventos grandes. Em um deles, mais de 10 mil pessoas passaram pelo app.
 
