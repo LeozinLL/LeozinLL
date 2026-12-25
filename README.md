@@ -1,55 +1,47 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-escuro.svg">
-  <img src="assets/titulo-claro.svg" width="520" alt="Leonardo Lima, desenvolvedor front-end">
-</picture>
+<a href="https://leonardollr.vercel.app"><picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/topo-escuro-parado.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/topo-claro-parado.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/topo-escuro.webp">
+  <img src="assets/topo-claro.webp" width="100%" alt="Leonardo Lima, desenvolvedor front-end. Um Saturno feito de 10 mil esferas se desmancha e vira o QR Code do LinkedIn dele.">
+</picture></a>
 
-Trabalho com interfaces web e mobile desde 2022. Já fiz aplicativo de credenciamento, checkout e fluxos de criação de eventos, em produtos usados por milhares de pessoas.
+Faço interfaces web e mobile desde 2022. Gosto de ficar perto do produto e entender o problema antes de escrever a primeira linha. Trabalho com agentes de IA no dia a dia e sou bacharel em Sistemas de Informação pela UFF.
 
-Gosto de ficar perto do produto e entender o problema antes de escrever a interface. Sou bacharel em Sistemas de Informação pela UFF.
-
-<a href="https://leonardollr.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/portfolio-escuro.svg"><img src="assets/icones/portfolio-claro.svg" height="36" alt="Portfólio"></picture></a>
-<a href="https://www.linkedin.com/in/leonardollr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/linkedin-escuro.svg"><img src="assets/icones/linkedin-claro.svg" height="36" alt="LinkedIn"></picture></a>
+<a href="https://leonardollr.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-escuro.svg"><img src="assets/portfolio-claro.svg" height="44" alt="Portfólio"></picture></a>
+<a href="https://www.linkedin.com/in/leonardollr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-escuro.svg"><img src="assets/linkedin-claro.svg" height="44" alt="LinkedIn"></picture></a>
 
 ## Projetos
 
-### [E-i Check-in](https://apps.apple.com/us/app/id1071614268)
+<a href="https://leonardollr.vercel.app/projetos/ei-check-in"><img src="assets/ei-check-in.webp" width="100%" alt="E-i Check-in: QR Code feito de esferas e ilustração de uma lista de credenciamento, com nomes fictícios"></a>
 
-<a href="https://apps.apple.com/us/app/id1071614268"><img src="assets/ei-check-in.webp" width="100%" alt="Ilustração de uma lista de credenciamento no celular, com nomes fictícios"></a>
+Aplicativo de credenciamento, publicado na App Store e no Google Play. Conduzi do planejamento à publicação. A entrada é por QR Code ou pela busca do nome, em uma lista que aguenta eventos grandes: em um deles, mais de 10 mil pessoas passaram pelo app.
 
-Aplicativo de credenciamento que desenvolvi na E&#8209;inscrição, publicado na App Store e no Google Play. Conduzi o projeto do planejamento à publicação. A entrada é feita pela leitura do QR Code ou pela busca do participante, em uma lista virtualizada para aguentar eventos grandes. Em um deles, mais de 10 mil pessoas passaram pelo app.
+`React Native` `TypeScript` · [App Store](https://apps.apple.com/br/app/id1071614268)
 
-`React Native` `TypeScript`
+<br>
 
-### [Drop](https://dropdj.com.br)
+<a href="https://leonardollr.vercel.app/projetos/evento-e-checkout"><img src="assets/evento-e-checkout.webp" width="100%" alt="Evento e checkout: ingresso feito de esferas e ilustração de um formulário de evento ao lado do checkout"></a>
 
-<a href="https://dropdj.com.br"><img src="assets/drop.webp" width="100%" alt="Site de demonstração feito no Drop e duas telas do painel no celular: agenda e orçamentos"></a>
+Na E&#8209;inscrição, participei da refatoração da criação de eventos, o fluxo principal da plataforma, e do novo checkout. No portfólio há uma demonstração com dados fictícios: monte um evento e veja o checkout acompanhar.
 
-Plataforma de sites para DJs, criada por mim. Cada cliente tem o próprio site e um painel para editar conteúdo, agenda e visual. Todos rodam na mesma aplicação, com os dados separados por cliente. O código é privado.
+[Testar a demonstração](https://leonardollr.vercel.app/projetos/evento-e-checkout)
 
-`Astro` `React` `TypeScript` `Cloudflare Workers`
+<br>
 
-### [Sites profissionais](https://github.com/LeozinLL/sites-profissionais)
+<a href="https://leonardollr.vercel.app/projetos/drop"><img src="assets/drop.webp" width="100%" alt="Drop: pista de dança feita de esferas, quatro temas de site e o painel no celular"></a>
 
-Skill de código aberto para agentes como Claude, Cursor e Codex. Reúne critérios de layout, texto, movimento e desempenho para criar sites, e um verificador que testa a página em três tamanhos de tela e aponta os defeitos.
+Minha plataforma de sites para DJs. Cada cliente tem o próprio site e um painel que cabe no celular, todos na mesma aplicação. O código é privado.
 
-```
-ERRO   a página rola de lado (500px em 360px)  (celular)
-ERRO   campo com letra menor que 16px (dá zoom no iPhone)  (celular, tablet)
-AVISO  falta og:image (prévia do link)  (celular, computador, tablet)
-```
+`Astro` `React` `TypeScript` `Cloudflare Workers` · [dropdj.com.br](https://dropdj.com.br)
+
+<br>
+
+<a href="https://github.com/LeozinLL/sites-profissionais"><img src="assets/sites-profissionais.webp" width="100%" alt="Sites profissionais: página feita de esferas e o mesmo convite com defeitos marcados e corrigido"></a>
+
+Skill de código aberto que ensina agentes como Claude, Cursor e Codex a fazer site com critério, e um verificador que abre a página em três tamanhos de tela e acha o que quebrou.
+
+`JavaScript` `Playwright` · [Repositório](https://github.com/LeozinLL/sites-profissionais)
 
 ## Tecnologias
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/react-escuro.svg"><img src="assets/icones/react-claro.svg" height="36" alt="React"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/react-native-escuro.svg"><img src="assets/icones/react-native-claro.svg" height="36" alt="React Native"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/typescript-escuro.svg"><img src="assets/icones/typescript-claro.svg" height="36" alt="TypeScript"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/javascript-escuro.svg"><img src="assets/icones/javascript-claro.svg" height="36" alt="JavaScript"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/angular-escuro.svg"><img src="assets/icones/angular-claro.svg" height="36" alt="Angular"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/astro-escuro.svg"><img src="assets/icones/astro-claro.svg" height="36" alt="Astro"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/tailwind-escuro.svg"><img src="assets/icones/tailwind-claro.svg" height="36" alt="Tailwind CSS"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/mantine-escuro.svg"><img src="assets/icones/mantine-claro.svg" height="36" alt="Mantine"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/cloudflare-escuro.svg"><img src="assets/icones/cloudflare-claro.svg" height="36" alt="Cloudflare Workers"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/python-escuro.svg"><img src="assets/icones/python-claro.svg" height="36" alt="Python"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/vitest-escuro.svg"><img src="assets/icones/vitest-claro.svg" height="36" alt="Vitest"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/figma-escuro.svg"><img src="assets/icones/figma-claro.svg" height="36" alt="Figma"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/git-escuro.svg"><img src="assets/icones/git-claro.svg" height="36" alt="Git"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tecnologias-escuro.svg"><img src="assets/tecnologias-claro.svg" width="100%" alt="React, React Native, TypeScript, JavaScript, Astro, Angular, Tailwind CSS, Claude Code, Cloudflare, Mantine, Figma, Vitest e Python"></picture>
